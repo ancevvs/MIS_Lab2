@@ -1,0 +1,1 @@
+ D:\\StudioProjects\\RecipesApp\\.dart_tool\\flutter_build\\d923de2be7da472a6ffaea8cb4403192\\native_assets.json: 
